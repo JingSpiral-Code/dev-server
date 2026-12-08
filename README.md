@@ -15,7 +15,7 @@ The server lives with the session: closing the session stops it, together with e
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install dev-server --marketplace slepyorol123-sketch/dev-server
+/plugin install dev-server --marketplace JingSpiral-Code/dev-server
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user: every session).
@@ -23,9 +23,9 @@ Answer `y` to add the marketplace, then pick a scope (user: every session).
 From a shell:
 
 ```
-claude plugin install dev-server --marketplace slepyorol123-sketch/dev-server
+claude plugin install dev-server --marketplace JingSpiral-Code/dev-server
 ```
 
-In the desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `slepyorol123-sketch/dev-server`, then **Add plugin**.
+In the desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `JingSpiral-Code/dev-server`, then **Add plugin**.
 
 Built on Claude Code's function-hooks mod API (early access); tested on Claude Code 2.1.335 on Windows.

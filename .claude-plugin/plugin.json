@@ -2,9 +2,9 @@
   "name": "dev-server",
   "version": "0.1.0",
   "description": "Start, stop and watch the project's dev server from a band above the prompt, /dev, or Claude's own tools.",
-  "author": { "name": "slepyorol123-sketch", "url": "https://github.com/slepyorol123-sketch" },
-  "homepage": "https://github.com/slepyorol123-sketch/dev-server",
-  "repository": "https://github.com/slepyorol123-sketch/dev-server",
+  "author": { "name": "JingSpiral-Code", "url": "https://github.com/JingSpiral-Code" },
+  "homepage": "https://github.com/JingSpiral-Code/dev-server",
+  "repository": "https://github.com/JingSpiral-Code/dev-server",
   "types": "./types/index.d.ts",
   "network": { "hosts": ["localhost"] }
 }
