@@ -1,0 +1,12 @@
+{
+  "name": "dev-server",
+  "owner": { "name": "slepyorol123-sketch" },
+  "description": "The dev-server mod for Claude Code: run your project's dev server from a band above the prompt.",
+  "plugins": [
+    {
+      "name": "dev-server",
+      "source": "./",
+      "description": "Start, stop and watch the project's dev server from a band above the prompt, /dev, or Claude's own tools."
+    }
+  ]
+}
